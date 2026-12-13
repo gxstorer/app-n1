@@ -22,7 +22,7 @@ Issues are public. Describe what happened, but never post your own records, scor
 In the app on your iPhone, with today's values copied to your Apple Watch and widgets. Nothing is sent to the developer.
 
 **How do I keep a copy?**
-Settings › Data › Export and backup › Back up. Save the file somewhere safe, such as iCloud Drive. To move to a new phone, restore that file in the app there. You can also export your records as spreadsheets.
+Settings › Data › Export and backup › Back up everything. Save the file somewhere safe, such as iCloud Drive. To move to a new phone, use Restore from a backup in the app there. You can also export your records as spreadsheets.
 
 **How do I delete everything?**
 Settings › Data › Import › Delete all data, or delete the app. Backups and exported files you saved are yours to delete separately.
@@ -34,7 +34,7 @@ n1 only reads what Apple Health has and what you allowed. Check Settings › Hea
 Open n1 on the iPhone, then on the Watch. The Watch asks the phone for today's values when it opens.
 
 **Can I try it without my own data?**
-Yes. On the introduction's first page, or in Settings › About, choose to look around with sample data: 180 made-up days, kept only while you look and never saved.
+Yes. On the introduction's first page, or in Settings › About, tap Look around with sample data: 180 made-up days, kept only while you look and never saved.
 
 **Why does it not show my answers before I score?**
 Scoring is blind. Nothing worked out from past scores or from today's Health data is shown until you score the day, so what you see doesn't sway the score.
