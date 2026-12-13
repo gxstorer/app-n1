@@ -87,4 +87,4 @@ If n1 were ever sold or handed to someone else, this policy would go with it, an
 
 ## Contact
 
-Questions about this policy or about n1: see the [support page](https://grantxstorer.com/n1/), or open an issue at [github.com/gxstorer/n1/issues](https://github.com/gxstorer/n1/issues). Issues are public, so never post your own records there.
+Questions about this policy or about n1: see the [support page](https://grantxstorer.com/app-n1/), or open an issue at [github.com/gxstorer/app-n1/issues](https://github.com/gxstorer/app-n1/issues). Issues are public, so never post your own records there.

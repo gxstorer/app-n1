@@ -10,7 +10,7 @@ Everything stays on your iPhone and Apple Watch. There are no accounts, ads or t
 
 ## Getting help
 
-Questions, problems or ideas: [open an issue on GitHub](https://github.com/gxstorer/n1/issues).
+Questions, problems or ideas: [open an issue on GitHub](https://github.com/gxstorer/app-n1/issues).
 
 Issues are public. Describe what happened, but never post your own records, scores or health data.
 
