@@ -2,8 +2,6 @@
 title: n1 Personal Study — Support
 ---
 
-# n1 Personal Study
-
 Support · [Privacy](privacy/)
 
 **Discover what moves you.** n1 is an iPhone and Apple Watch app for studying your own days. You rate each day for mood, energy and productivity. The app gathers your sleep, activity and the rest from Apple Health or in a few taps. Then it shows which conditions go with your better days, always with how many days each answer rests on. When something looks promising, you can test it with a simple experiment on randomly chosen days.
