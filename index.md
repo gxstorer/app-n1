@@ -12,13 +12,13 @@ Everything stays on your iPhone and Apple Watch. There are no accounts, ads or t
 
 n1 is in beta testing before its App Store release. To try it, open [the TestFlight link](https://testflight.apple.com/join/xKfXJs5P) on your iPhone and follow the steps: install Apple's TestFlight app, then n1 from it. The Apple Watch app comes with it. n1 needs iOS 27 or later. If the link says the beta isn't open yet, try again in a day or two.
 
-The beta works like the released app: your records stay on your phone. Beta builds can have bugs, so back up now and then (Settings › Data › Export and backup). Send feedback from TestFlight (take a screenshot, then Share Beta Feedback) or open an issue below.
+The beta works like the released app: your records stay on your phone. Beta builds can have bugs, so back up now and then (Settings › Data › Export and backup). Send feedback from TestFlight (take a screenshot, then Share Beta Feedback) or get in touch as below.
 
 ## Getting help
 
-Questions, problems or ideas: [open an issue on GitHub](https://github.com/gxstorer/app-n1/issues).
+Questions, problems or ideas: email [gxstorer@gmail.com](mailto:gxstorer@gmail.com). If you use GitHub, you can [open an issue](https://github.com/gxstorer/app-n1/issues) instead.
 
-Issues are public. Describe what happened, but never post your own records, scores or health data.
+Describe what happened, but leave out your own records, scores and health data. GitHub issues are public.
 
 ## Common questions
 

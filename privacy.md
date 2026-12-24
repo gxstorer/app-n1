@@ -7,7 +7,7 @@ permalink: /privacy/
 
 [Support](../) · Privacy
 
-_Effective December 12, 2026._
+_Effective December 24, 2026._
 
 n1 is an app for studying your own days: you rate each day, and the app compares those ratings with your sleep, activity and the other things you record. It was built so that your records stay yours.
 
@@ -83,8 +83,9 @@ If n1 were ever sold or handed to someone else, this policy would go with it, an
 
 ### What has changed
 
+- December 24, 2026: an email address added under Contact. Nothing about your data changed.
 - December 12, 2026: first version.
 
 ## Contact
 
-Questions about this policy or about n1: see the [support page](https://grantxstorer.com/app-n1/), or open an issue at [github.com/gxstorer/app-n1/issues](https://github.com/gxstorer/app-n1/issues). Issues are public, so never post your own records there.
+Questions about this policy or about n1: email [gxstorer@gmail.com](mailto:gxstorer@gmail.com), see the [support page](https://grantxstorer.com/app-n1/), or open an issue at [github.com/gxstorer/app-n1/issues](https://github.com/gxstorer/app-n1/issues). Issues are public, so never post your own records there.
