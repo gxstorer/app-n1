@@ -8,11 +8,9 @@ Support · [Privacy](privacy/)
 
 Everything stays on your iPhone and Apple Watch. There are no accounts, ads or tracking. See the [privacy policy](privacy/).
 
-## Try the beta
+## Get n1
 
-n1 is in beta testing before its App Store release. To try it, open [the TestFlight link](https://testflight.apple.com/join/xKfXJs5P) on your iPhone and follow the steps: install Apple's TestFlight app, then n1 from it. The Apple Watch app comes with it. n1 needs iOS 27 or later. If the link says the beta isn't open yet, try again in a day or two.
-
-The beta works like the released app: your records stay on your phone. Beta builds can have bugs, so back up now and then (Settings › Data › Export and backup). Send feedback from TestFlight (take a screenshot, then Share Beta Feedback) or get in touch as below.
+n1 is free [on the App Store](https://apps.apple.com/app/id6846853698). The Apple Watch app comes with it. n1 needs iOS 27 or later.
 
 ## Getting help
 
